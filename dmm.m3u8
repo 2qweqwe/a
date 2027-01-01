@@ -313,178 +313,360 @@ http://185.23.80.23:8080/PlayboyTV/index.m3u8
 http://185.23.80.23:8080/BlueHustler/index.m3u8
 
 
-#EXTINF:-1,BIH: AL JAZZERA BALKANS HD
-http://31.43.191.125:8080/restream/restream/144170
-#EXTINF:-1,BIH: ALFA TV
-http://31.43.191.125:8080/restream/restream/144171
-#EXTINF:-1,BIH: ATV BANJA LUKA
-http://31.43.191.125:8080/restream/restream/144172
-#EXTINF:-1,BIH: BHT 1
-http://31.43.191.125:8080/restream/restream/144173
-#EXTINF:-1,BIH: BN TV
-http://31.43.191.125:8080/restream/restream/144174
-#EXTINF:-1,BIH: BN TV (B)
-http://31.43.191.125:8080/restream/restream/144175
-#EXTINF:-1,BIH: CITY TV
-http://31.43.191.125:8080/restream/restream/144176
-#EXTINF:-1,BIH: ELTA 2 HD
-http://31.43.191.125:8080/restream/restream/144177
-#EXTINF:-1,BIH: ELTA TV
-http://31.43.191.125:8080/restream/restream/144178
-#EXTINF:-1,BIH: FACE TV
-http://31.43.191.125:8080/restream/restream/144179
-#EXTINF:-1,BIH: FTV
-http://31.43.191.125:8080/restream/restream/144180
-#EXTINF:-1,BIH: GLAS DRINE
-http://31.43.191.125:8080/restream/restream/144181
-#EXTINF:-1,BIH: HAYAT PLUS
-http://31.43.191.125:8080/restream/restream/144182
-#EXTINF:-1,BIH: HAYAT TV
-http://31.43.191.125:8080/restream/restream/144183
-#EXTINF:-1,BIH: HEMA TV
-http://31.43.191.125:8080/restream/restream/144184
-#EXTINF:-1,BIH: HIT BRCKO TV
-http://31.43.191.125:8080/restream/restream/144185
-#EXTINF:-1,BIH: IZVORNA TV
-http://31.43.191.125:8080/restream/restream/144186
-#EXTINF:-1,BIH: K3 TV
-http://31.43.191.125:8080/restream/restream/144187
-#EXTINF:-1,BIH: MEKA TV
-http://31.43.191.125:8080/restream/restream/144188
-#EXTINF:-1,BIH: MTV IGMAN HD
-http://31.43.191.125:8080/restream/restream/144189
-#EXTINF:-1,BIH: MYTV
-http://31.43.191.125:8080/restream/restream/144190
-#EXTINF:-1,BIH: N1
-http://31.43.191.125:8080/restream/restream/144191
-#EXTINF:-1,BIH: N1 (B)
-http://31.43.191.125:8080/restream/restream/144192
-#EXTINF:-1,BIH: NOVA BH
-http://31.43.191.125:8080/restream/restream/144193
-#EXTINF:-1,BIH: NOVA BH (B)
-http://31.43.191.125:8080/restream/restream/144194
-#EXTINF:-1,BIH: NTV IC KAKANJ
-http://31.43.191.125:8080/restream/restream/144195
-#EXTINF:-1,BIH: O KANAL
-http://31.43.191.125:8080/restream/restream/144196
-#EXTINF:-1,BIH: OBN
-http://31.43.191.125:8080/restream/restream/144197
-#EXTINF:-1,BIH: OBN (B)
-http://31.43.191.125:8080/restream/restream/144198
-#EXTINF:-1,BIH: PINK BH
-http://31.43.191.125:8080/restream/restream/144199
-#EXTINF:-1,BIH: POSAVINA TV
-http://31.43.191.125:8080/restream/restream/144200
-#EXTINF:-1,BIH: QOURAN BOSNA TV
-http://31.43.191.125:8080/restream/restream/144201
-#EXTINF:-1,BIH: RTRS
-http://31.43.191.125:8080/restream/restream/144202
-#EXTINF:-1,BIH: RTRS PLUS
-http://31.43.191.125:8080/restream/restream/144203
-#EXTINF:-1,BIH: RTV HERCEG BOSNE
-http://31.43.191.125:8080/restream/restream/144204
-#EXTINF:-1,BIH: RTV SANA
-http://31.43.191.125:8080/restream/restream/144205
-#EXTINF:-1,BIH: RTV VISOKO HD
-http://31.43.191.125:8080/restream/restream/144206
-#EXTINF:-1,BIH: SANDZAK TV
-http://31.43.191.125:8080/restream/restream/144207
-#EXTINF:-1,BIH: TK
-http://31.43.191.125:8080/restream/restream/144208
-#EXTINF:-1,BIH: TV 5 ISLAM
-http://31.43.191.125:8080/restream/restream/144209
-#EXTINF:-1,BIH: TV B1 GRADACAC
-http://31.43.191.125:8080/restream/restream/144210
-#EXTINF:-1,BIH: TV PODRINJE
-http://31.43.191.125:8080/restream/restream/144211
-#EXTINF:-1,BIH: TV SARAJEVO
-http://31.43.191.125:8080/restream/restream/144212
-#EXTINF:-1,BIH: TV SLON EXTRA
-http://31.43.191.125:8080/restream/restream/144213
-#EXTINF:-1,BIH: TV ZENICA
-http://31.43.191.125:8080/restream/restream/144214
-#EXTINF:-1,BIH: USK HD
-http://31.43.191.125:8080/restream/restream/144215
-#EXTINF:-1,BIH: VIKOM TV
-http://31.43.191.125:8080/restream/restream/144216
-#EXTINF:-1,CRO: BANOVINA TV
-http://31.43.191.125:8080/restream/restream/144217
-#EXTINF:-1,CRO: DOMA TV
-http://31.43.191.125:8080/restream/restream/144218
-#EXTINF:-1,CRO: HRT 1
-http://31.43.191.125:8080/restream/restream/144219
-#EXTINF:-1,CRO: HRT 1 (B)
-http://31.43.191.125:8080/restream/restream/144220
-#EXTINF:-1,CRO: HRT 2
-http://31.43.191.125:8080/restream/restream/144221
-#EXTINF:-1,CRO: HRT 2 (B)
-http://31.43.191.125:8080/restream/restream/144222
-#EXTINF:-1,CRO: HRT 3
-http://31.43.191.125:8080/restream/restream/144223
-#EXTINF:-1,CRO: HRT 3 (B)
-http://31.43.191.125:8080/restream/restream/144224
-#EXTINF:-1,CRO: HRT 4
-http://31.43.191.125:8080/restream/restream/144225
-#EXTINF:-1,CRO: HRT 4 (B)
-http://31.43.191.125:8080/restream/restream/144226
-#EXTINF:-1,CRO: HRT INT
-http://31.43.191.125:8080/restream/restream/144227
-#EXTINF:-1,CRO: HRT INT (B)
-http://31.43.191.125:8080/restream/restream/144228
-#EXTINF:-1,CRO: KANAL RI
-http://31.43.191.125:8080/restream/restream/144229
-#EXTINF:-1,CRO: LAUDATO TV
-http://31.43.191.125:8080/restream/restream/144230
-#EXTINF:-1,CRO: LIBERTAS TV
-http://31.43.191.125:8080/restream/restream/144231
-#EXTINF:-1,CRO: MREZA SPLIT
-http://31.43.191.125:8080/restream/restream/144232
-#EXTINF:-1,CRO: N1
-http://31.43.191.125:8080/restream/restream/144233
-#EXTINF:-1,CRO: N1 (B)
-http://31.43.191.125:8080/restream/restream/144234
-#EXTINF:-1,CRO: NOVA TV
-http://31.43.191.125:8080/restream/restream/144235
-#EXTINF:-1,CRO: NOVA TV (B)
-http://31.43.191.125:8080/restream/restream/144236
-#EXTINF:-1,CRO: OSJECKA TV
-http://31.43.191.125:8080/restream/restream/144237
-#EXTINF:-1,CRO: OTV (JABUKA TV)
-http://31.43.191.125:8080/restream/restream/144238
-#EXTINF:-1,CRO: RTL
-http://31.43.191.125:8080/restream/restream/144239
-#EXTINF:-1,CRO: RTL (B)
-http://31.43.191.125:8080/restream/restream/144240
-#EXTINF:-1,CRO: RTL 2
-http://31.43.191.125:8080/restream/restream/144241
-#EXTINF:-1,CRO: RTL ADRIA
-http://31.43.191.125:8080/restream/restream/144242
-#EXTINF:-1,CRO: RTL CRIME
-http://31.43.191.125:8080/restream/restream/144243
-#EXTINF:-1,CRO: RTL CROATIA WORLD
-http://31.43.191.125:8080/restream/restream/144244
-#EXTINF:-1,CRO: RTL LIVING
-http://31.43.191.125:8080/restream/restream/144245
-#EXTINF:-1,CRO: RTL PASSION
-http://31.43.191.125:8080/restream/restream/144246
-#EXTINF:-1,CRO: RTL PLAY PREMIUM
-http://31.43.191.125:8080/restream/restream/144247
-#EXTINF:-1,CRO: RTL PLUS
-http://31.43.191.125:8080/restream/restream/144248
-#EXTINF:-1,CRO: SLAVONSKA TV
-http://31.43.191.125:8080/restream/restream/144249
-#EXTINF:-1,CRO: TREND TV
-http://31.43.191.125:8080/restream/restream/144250
-#EXTINF:-1,CRO: TV ZAPAD
-http://31.43.191.125:8080/restream/restream/144251
-#EXTINF:-1,CRO: VINKOVACKA TV
-http://31.43.191.125:8080/restream/restream/144252
-#EXTINF:-1,CRO: VTV TELEVIZIJA
-http://31.43.191.125:8080/restream/restream/144253
-#EXTINF:-1,CRO: Z1
-http://31.43.191.125:8080/restream/restream/144254
-#EXTINF:-1,CRO: ZDRAVA TV
-http://31.43.191.125:8080/restream/restream/144255
+#EXTINF:-1,SRB: 24 KITCHEN
+http://31.43.191.125:8080/restream/restream/3857
+#EXTINF:-1,SRB: AS TV
+http://31.43.191.125:8080/restream/restream/3858
+#EXTINF:-1,SRB: ANP
+http://31.43.191.125:8080/restream/restream/3859
+#EXTINF:-1,SRB: B92
+http://31.43.191.125:8080/restream/restream/3860
+#EXTINF:-1,SRB: BABY TV
+http://31.43.191.125:8080/restream/restream/3861
+#EXTINF:-1,SRB: BALKANIKA
+http://31.43.191.125:8080/restream/restream/3862
+#EXTINF:-1,SRB: BANOVINA TV
+http://31.43.191.125:8080/restream/restream/3863
+#EXTINF:-1,SRB: BELLE AMIE
+http://31.43.191.125:8080/restream/restream/3864
+#EXTINF:-1,SRB: CINEMANIA
+http://31.43.191.125:8080/restream/restream/3865
+#EXTINF:-1,SRB: DISCOVERY TLC
+http://31.43.191.125:8080/restream/restream/3866
+#EXTINF:-1,SRB: DUGA TV
+http://31.43.191.125:8080/restream/restream/3867
+#EXTINF:-1,SRB: FILM KLUB EXTRA
+http://31.43.191.125:8080/restream/restream/3868
+#EXTINF:-1,SRB: FILMBOX EXTRA
+http://31.43.191.125:8080/restream/restream/3869
+#EXTINF:-1,SRB: FOOD NETWORK
+http://31.43.191.125:8080/restream/restream/3870
+#EXTINF:-1,SRB: GRAND 2
+http://31.43.191.125:8080/restream/restream/3871
+#EXTINF:-1,SRB: HAPPY PAROVI
+http://31.43.191.125:8080/restream/restream/3872
+#EXTINF:-1,SRB: HAPPY TV
+http://31.43.191.125:8080/restream/restream/3873
+#EXTINF:-1,SRB: HAYAT FOLK
+http://31.43.191.125:8080/restream/restream/3874
+#EXTINF:-1,SRB: HBO ADRIA
+http://31.43.191.125:8080/restream/restream/3875
+#EXTINF:-1,SRB: HISTORY 2
+http://31.43.191.125:8080/restream/restream/3876
+#EXTINF:-1,SRB: HNTV
+http://31.43.191.125:8080/restream/restream/3877
+#EXTINF:-1,SRB: IDJ TV
+http://31.43.191.125:8080/restream/restream/3878
+#EXTINF:-1,SRB: ISTOK TV
+http://31.43.191.125:8080/restream/restream/3879
+#EXTINF:-1,SRB: IZVORNA TV
+http://31.43.191.125:8080/restream/restream/3880
+#EXTINF:-1,SRB: JEFIMIJA TV
+http://31.43.191.125:8080/restream/restream/3881
+#EXTINF:-1,SRB: JUGOTOV TV
+http://31.43.191.125:8080/restream/restream/3882
+#EXTINF:-1,SRB: K1 TV
+http://31.43.191.125:8080/restream/restream/3883
+#EXTINF:-1,SRB: KANAL 6
+http://31.43.191.125:8080/restream/restream/3884
+#EXTINF:-1,SRB: KCN 1 TV
+http://31.43.191.125:8080/restream/restream/3885
+#EXTINF:-1,SRB: KCN 2 TV
+http://31.43.191.125:8080/restream/restream/3886
+#EXTINF:-1,SRB: KCN 3 TV
+http://31.43.191.125:8080/restream/restream/3887
+#EXTINF:-1,SRB: KURIR TV
+http://31.43.191.125:8080/restream/restream/3888
+#EXTINF:-1,SRB: LOV AND RIBOLOV
+http://31.43.191.125:8080/restream/restream/3889
+#EXTINF:-1,SRB: MINI TV
+http://31.43.191.125:8080/restream/restream/3890
+#EXTINF:-1,SRB: MINIMAX/CINEMANIA
+http://31.43.191.125:8080/restream/restream/3891
+#EXTINF:-1,SRB: N1 SRBIJA
+http://31.43.191.125:8080/restream/restream/3892
+#EXTINF:-1,SRB: NAT GEO
+http://31.43.191.125:8080/restream/restream/3893
+#EXTINF:-1,SRB: NAT GEO WILD
+http://31.43.191.125:8080/restream/restream/3894
+#EXTINF:-1,SRB: NICK JR
+http://31.43.191.125:8080/restream/restream/3895
+#EXTINF:-1,SRB: O 2
+http://31.43.191.125:8080/restream/restream/3897
+#EXTINF:-1,SRB: OTV VALENTINO
+http://31.43.191.125:8080/restream/restream/3898
+#EXTINF:-1,SRB: PARTIZAN TV
+http://31.43.191.125:8080/restream/restream/3899
+#EXTINF:-1,SRB: PIKABOO
+http://31.43.191.125:8080/restream/restream/3900
+#EXTINF:-1,SRB: PINK 1
+http://31.43.191.125:8080/restream/restream/3901
+#EXTINF:-1,SRB: PINK 2
+http://31.43.191.125:8080/restream/restream/3902
+#EXTINF:-1,SRB: PINK 3
+http://31.43.191.125:8080/restream/restream/3903
+#EXTINF:-1,SRB: PINK ACTION
+http://31.43.191.125:8080/restream/restream/3904
+#EXTINF:-1,SRB: PINK BH
+http://31.43.191.125:8080/restream/restream/3905
+#EXTINF:-1,SRB: PINK CLASSIC
+http://31.43.191.125:8080/restream/restream/3906
+#EXTINF:-1,SRB: PINK COMEDY
+http://31.43.191.125:8080/restream/restream/3907
+#EXTINF:-1,SRB: PINK CRIME & MYSTERY
+http://31.43.191.125:8080/restream/restream/3908
+#EXTINF:-1,SRB: PINK EXTRA
+http://31.43.191.125:8080/restream/restream/3909
+#EXTINF:-1,SRB: PINK FAMILY
+http://31.43.191.125:8080/restream/restream/3910
+#EXTINF:-1,SRB: PINK FASHION
+http://31.43.191.125:8080/restream/restream/3911
+#EXTINF:-1,SRB: PINK FILM
+http://31.43.191.125:8080/restream/restream/3912
+#EXTINF:-1,SRB: PINK FOLK 1
+http://31.43.191.125:8080/restream/restream/3913
+#EXTINF:-1,SRB: PINK FOLK 2
+http://31.43.191.125:8080/restream/restream/3914
+#EXTINF:-1,SRB: PINK HAHA
+http://31.43.191.125:8080/restream/restream/3915
+#EXTINF:-1,SRB: PINK HORROR
+http://31.43.191.125:8080/restream/restream/3916
+#EXTINF:-1,SRB: PINK KIDS
+http://31.43.191.125:8080/restream/restream/3917
+#EXTINF:-1,SRB: PINK KONCERT
+http://31.43.191.125:8080/restream/restream/3918
+#EXTINF:-1,SRB: PINK KUVAR
+http://31.43.191.125:8080/restream/restream/3919
+#EXTINF:-1,SRB: PINK LOL
+http://31.43.191.125:8080/restream/restream/3920
+#EXTINF:-1,SRB: PINK MOVIES
+http://31.43.191.125:8080/restream/restream/3921
+#EXTINF:-1,SRB: PINK PEDIA
+http://31.43.191.125:8080/restream/restream/3922
+#EXTINF:-1,SRB: PINK PLUS
+http://31.43.191.125:8080/restream/restream/3923
+#EXTINF:-1,SRB: PINK PREMIUM
+http://31.43.191.125:8080/restream/restream/3924
+#EXTINF:-1,SRB: PINK REALITY
+http://31.43.191.125:8080/restream/restream/3925
+#EXTINF:-1,SRB: PINK ROMANCE
+http://31.43.191.125:8080/restream/restream/3926
+#EXTINF:-1,SRB: PINK SCI-FI & FANTASY
+http://31.43.191.125:8080/restream/restream/3927
+#EXTINF:-1,SRB: PINK SERJIE
+http://31.43.191.125:8080/restream/restream/3928
+#EXTINF:-1,SRB: PINK SHOW
+http://31.43.191.125:8080/restream/restream/3929
+#EXTINF:-1,SRB: PINK SOAP
+http://31.43.191.125:8080/restream/restream/3930
+#EXTINF:-1,SRB: PINK STYLE
+http://31.43.191.125:8080/restream/restream/3931
+#EXTINF:-1,SRB: PINK SUPER KIDS
+http://31.43.191.125:8080/restream/restream/3932
+#EXTINF:-1,SRB: PINK THRILLER
+http://31.43.191.125:8080/restream/restream/3933
+#EXTINF:-1,SRB: PINK WESTERN
+http://31.43.191.125:8080/restream/restream/3934
+#EXTINF:-1,SRB: PINK WORLD
+http://31.43.191.125:8080/restream/restream/3935
+#EXTINF:-1,SRB: PINK WORLD CINEMA
+http://31.43.191.125:8080/restream/restream/3936
+#EXTINF:-1,SRB: PINK ZABAVA
+http://31.43.191.125:8080/restream/restream/3937
+#EXTINF:-1,SRB: PRVA KICK
+http://31.43.191.125:8080/restream/restream/3938
+#EXTINF:-1,SRB: PRVA MAX
+http://31.43.191.125:8080/restream/restream/3939
+#EXTINF:-1,SRB: PRVA PLUS
+http://31.43.191.125:8080/restream/restream/3940
+#EXTINF:-1,SRB: PRVA TV
+http://31.43.191.125:8080/restream/restream/3941
+#EXTINF:-1,SRB: PRVA WORLD
+http://31.43.191.125:8080/restream/restream/3942
+#EXTINF:-1,SRB: ROMA TV
+http://31.43.191.125:8080/restream/restream/3943
+#EXTINF:-1,SRB: RTL KOCKICA
+http://31.43.191.125:8080/restream/restream/3944
+#EXTINF:-1,SRB: RTRS
+http://31.43.191.125:8080/restream/restream/3945
+#EXTINF:-1,SRB: RTS 1
+http://31.43.191.125:8080/restream/restream/3946
+#EXTINF:-1,SRB: RTS 2
+http://31.43.191.125:8080/restream/restream/3947
+#EXTINF:-1,SRB: RTS 3
+http://31.43.191.125:8080/restream/restream/3948
+#EXTINF:-1,SRB: RTS DRAMA
+http://31.43.191.125:8080/restream/restream/3949
+#EXTINF:-1,SRB: RTS KOLO
+http://31.43.191.125:8080/restream/restream/3950
+#EXTINF:-1,SRB: RTS MUZIKA
+http://31.43.191.125:8080/restream/restream/3951
+#EXTINF:-1,SRB: RTS SATELIT
+http://31.43.191.125:8080/restream/restream/3952
+#EXTINF:-1,SRB: RTS SVET
+http://31.43.191.125:8080/restream/restream/3953
+#EXTINF:-1,SRB: RTS TREZOR
+http://31.43.191.125:8080/restream/restream/3954
+#EXTINF:-1,SRB: RTS ZIVOT
+http://31.43.191.125:8080/restream/restream/3955
+#EXTINF:-1,SRB: RTV BOR
+http://31.43.191.125:8080/restream/restream/3956
+#EXTINF:-1,SRB: RTV NOVI PAZAR
+http://31.43.191.125:8080/restream/restream/3958
+#EXTINF:-1,SRB: RTV VOJVODINA 1
+http://31.43.191.125:8080/restream/restream/3959
+#EXTINF:-1,SRB: RTV VOJVODINA 2
+http://31.43.191.125:8080/restream/restream/3960
+#EXTINF:-1,SRB: SK
+http://31.43.191.125:8080/restream/restream/3961
+#EXTINF:-1,SRB: SOS KANAL
+http://31.43.191.125:8080/restream/restream/3962
+#EXTINF:-1,SRB: STUDIO B
+http://31.43.191.125:8080/restream/restream/3963
+#EXTINF:-1,SRB: SUPERSTAR TV
+http://31.43.191.125:8080/restream/restream/3964
+#EXTINF:-1,SRB: TOP SOUND
+http://31.43.191.125:8080/restream/restream/3965
+#EXTINF:-1,SRB: TOP TV
+http://31.43.191.125:8080/restream/restream/3966
+#EXTINF:-1,SRB: TRAVEL CHANNEL
+http://31.43.191.125:8080/restream/restream/3967
+#EXTINF:-1,SRB: TV HRAM
+http://31.43.191.125:8080/restream/restream/3968
+#EXTINF:-1,SRB: TV PIROT
+http://31.43.191.125:8080/restream/restream/3969
+#EXTINF:-1,SRB: TV SARAJEVO
+http://31.43.191.125:8080/restream/restream/3970
+#EXTINF:-1,SRB: ULTRA
+http://31.43.191.125:8080/restream/restream/3971
+#EXTINF:-1,SRB: USK BH
+http://31.43.191.125:8080/restream/restream/3972
+#EXTINF:-1,SRB: VAVOOM
+http://31.43.191.125:8080/restream/restream/3973
+#EXTINF:-1,SRB: VIASAT EXPLORER
+http://31.43.191.125:8080/restream/restream/3974
+#EXTINF:-1,SRB: VIASAT HISTORY
+http://31.43.191.125:8080/restream/restream/3975
+#EXTINF:-1,SRB: VIASAT NATURE
+http://31.43.191.125:8080/restream/restream/3976
+#EXTINF:-1,SRB: RTV MLAVA
+http://31.43.191.125:8080/restream/restream/3977
+#EXTINF:-1,SRB: PINK MUSIC 1
+http://31.43.191.125:8080/restream/restream/3978
+#EXTINF:-1,SRB: N1
+http://31.43.191.125:8080/restream/restream/114969
+#EXTINF:-1,SRB: Reality Parovi
+http://31.43.191.125:8080/restream/restream/114970
+#EXTINF:-1,SRB: Pink N Roll
+http://31.43.191.125:8080/restream/restream/114971
+#EXTINF:-1,SRB: UNA TV
+http://31.43.191.125:8080/restream/restream/114972
+#EXTINF:-1,SRB: Tanjug
+http://31.43.191.125:8080/restream/restream/114973
+#EXTINF:-1,SRB: Nova S
+http://31.43.191.125:8080/restream/restream/114974
+#EXTINF:-1,SRB: Red TV
+http://31.43.191.125:8080/restream/restream/114975
+#EXTINF:-1,SRB: RTV 1
+http://31.43.191.125:8080/restream/restream/114976
+#EXTINF:-1,SRB: RTV 2
+http://31.43.191.125:8080/restream/restream/114977
+#EXTINF:-1,SRB: RTV Mir
+http://31.43.191.125:8080/restream/restream/114978
+#EXTINF:-1,SRB: Euronews
+http://31.43.191.125:8080/restream/restream/114979
+#EXTINF:-1,SRB: SuperSat TV
+http://31.43.191.125:8080/restream/restream/114980
+#EXTINF:-1,SRB: Mlava Tv
+http://31.43.191.125:8080/restream/restream/114981
+#EXTINF:-1,SRB: TV Krusevac
+http://31.43.191.125:8080/restream/restream/114982
+#EXTINF:-1,SRB: TV Leskovac
+http://31.43.191.125:8080/restream/restream/114983
+#EXTINF:-1,SRB: TV Palma Plus Jagodina
+http://31.43.191.125:8080/restream/restream/114984
+#EXTINF:-1,SRB: Moje Happy Drustvo
+http://31.43.191.125:8080/restream/restream/115001
+#EXTINF:-1,SRB: Moja Happy Zemlja
+http://31.43.191.125:8080/restream/restream/115002
+#EXTINF:-1,SRB: Moj Happy Zivot
+http://31.43.191.125:8080/restream/restream/115003
+#EXTINF:-1,SRB: BlicTV
+http://31.43.191.125:8080/restream/restream/115004
+#EXTINF:-1,SRB: INSAJDER TV
+http://31.43.191.125:8080/restream/restream/115005
+#EXTINF:-1,SRB: INSTA TV
+http://31.43.191.125:8080/restream/restream/115006
+#EXTINF:-1,SRB: RTS Nauka
+http://31.43.191.125:8080/restream/restream/115007
+#EXTINF:-1,SRB: RTS Poletarac
+http://31.43.191.125:8080/restream/restream/115008
+#EXTINF:-1,SRB: RTS Klasika
+http://31.43.191.125:8080/restream/restream/115009
+#EXTINF:-1,SRB: Informer TV
+http://31.43.191.125:8080/restream/restream/115010
+#EXTINF:-1,SRB: Masa i Medved
+http://31.43.191.125:8080/restream/restream/115011
+#EXTINF:-1,SRB: Pepa Prase
+http://31.43.191.125:8080/restream/restream/115012
+#EXTINF:-1,SRB: Blejz i Cudovisne Masine
+http://31.43.191.125:8080/restream/restream/115013
+#EXTINF:-1,SRB: Patrolne Sape
+http://31.43.191.125:8080/restream/restream/115014
+#EXTINF:-1,SRB: Arena ESport
+http://31.43.191.125:8080/restream/restream/115015
+#EXTINF:-1,SRB: Arena Fight
+http://31.43.191.125:8080/restream/restream/115016
+#EXTINF:-1,SRB: Arena Sport 1x2
+http://31.43.191.125:8080/restream/restream/115017
+#EXTINF:-1,SRB: Arena Sport 1
+http://31.43.191.125:8080/restream/restream/115037
+#EXTINF:-1,SRB: Arena Sport 2
+http://31.43.191.125:8080/restream/restream/115038
+#EXTINF:-1,SRB: Arena Sport 3
+http://31.43.191.125:8080/restream/restream/115039
+#EXTINF:-1,SRB: Arena Sport 4
+http://31.43.191.125:8080/restream/restream/115040
+#EXTINF:-1,SRB: Arena Sport 5
+http://31.43.191.125:8080/restream/restream/115041
+#EXTINF:-1,SRB: Arena Sport 6
+http://31.43.191.125:8080/restream/restream/115018
+#EXTINF:-1,SRB: Arena Sport 7
+http://31.43.191.125:8080/restream/restream/115019
+#EXTINF:-1,SRB: Arena Sport 8
+http://31.43.191.125:8080/restream/restream/115020
+#EXTINF:-1,SRB: Arena Sport 9
+http://31.43.191.125:8080/restream/restream/115021
+#EXTINF:-1,SRB: Arena Sport 10
+http://31.43.191.125:8080/restream/restream/115022
+#EXTINF:-1,SRB: Nova Sport
+http://31.43.191.125:8080/restream/restream/115023
+#EXTINF:-1,SRB: Sport Klub ESport
+http://31.43.191.125:8080/restream/restream/115024
+#EXTINF:-1,SRB: Sport Klub 4K
+http://31.43.191.125:8080/restream/restream/115025
+#EXTINF:-1,SRB: Sport Klub HD
+http://31.43.191.125:8080/restream/restream/115026
+#EXTINF:-1,SRB: Sport Klub 1
+http://31.43.191.125:8080/restream/restream/115027
+#EXTINF:-1,SRB: Sport Klub 2
+http://31.43.191.125:8080/restream/restream/115028
+#EXTINF:-1,SRB: Sport Klub 3
+http://31.43.191.125:8080/restream/restream/115029
+#EXTINF:-1,SRB: Sport Klub 4
+http://31.43.191.125:8080/restream/restream/115030
+#EXTINF:-1,SRB: Sport Klub 5
+http://31.43.191.125:8080/restream/restream/115031
+#EXTINF:-1,SRB: Sport Klub 6
+http://31.43.191.125:8080/restream/restream/115032
+#EXTINF:-1,SRB: Sport Klub 7
+http://31.43.191.125:8080/restream/restream/115033
+#EXTINF:-1,SRB: Sport Klub 10
+http://31.43.191.125:8080/restream/restream/115034
+#EXTINF:-1,SRB: Zvezda TV
+http://31.43.191.125:8080/restream/restream/115035
+#EXTINF:-1,SRB: PALMA PLUS
+http://31.43.191.125:8080/restream/restream/3511
 #EXTINF:-1,EXYU: BABY TV
 http://31.43.191.125:8080/restream/restream/144256
 #EXTINF:-1,EXYU: BLEJZ I CUDOVISNE MASINE (SRB)
